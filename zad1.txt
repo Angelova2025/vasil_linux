@@ -1,0 +1,40 @@
+vboxuser@ububtu26:~/Documents$ cd task1
+vboxuser@ububtu26:~/Documents/task1$ mkdir lessons
+vboxuser@ububtu26:~/Documents/task1$ mkdir exercises
+vboxuser@ububtu26:~/Documents/task1$ mkdir temp
+vboxuser@ububtu26:~/Documents/task1$ ls
+exercises  lessons  temp
+vboxuser@ububtu26:~/Documents/task1$ cd lessons
+vboxuser@ububtu26:~/Documents/task1/lessons$ 
+vboxuser@ububtu26:~/Documents/task1/lessons$ touch lesson1.txt lesson2.txt
+vboxuser@ububtu26:~/Documents/task1/lessons$ ls
+lesson1.txt  lesson2.txt
+vboxuser@ububtu26:~/Documents/task1/lessons$ cd ..
+vboxuser@ububtu26:~/Documents/task1$ cd exercises
+vboxuser@ububtu26:~/Documents/task1/exercises$ touch exercises.txt exercises2.txt draft.txt
+vboxuser@ububtu26:~/Documents/task1/exercises$ ls
+draft.txt  exercises.txt  exercises2.txt
+vboxuser@ububtu26:~/Documents/task1/exercises$ rm draft.txt
+vboxuser@ububtu26:~/Documents/task1/exercises$ ls
+exercises.txt  exercises2.txt
+vboxuser@ububtu26:~/Documents/task1/exercises$ ls -R
+.:
+exercises.txt  exercises2.txt
+vboxuser@ububtu26:~/Documents/task1/exercises$ rmdir temp
+rmdir: failed to remove 'temp': No such file or directory
+vboxuser@ububtu26:~/Documents/task1/exercises$ cd..
+cd..: command not found
+vboxuser@ububtu26:~/Documents/task1/exercises$ cd ..
+vboxuser@ububtu26:~/Documents/task1$ rmdir temp
+vboxuser@ububtu26:~/Documents/task1$ ls -R
+.:
+exercises  lessons
+
+./exercises:
+exercises.txt  exercises2.txt
+
+./lessons:
+lesson1.txt  lesson2.txt
+vboxuser@ububtu26:~/Documents/task1$ cd ..
+vboxuser@ububtu26:~/Documents$ 
+

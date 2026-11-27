@@ -1,0 +1,58 @@
+vboxuser@ububtu26:~/Documents$ mkdir task2
+vboxuser@ububtu26:~/Documents$ cd task2
+vboxuser@ububtu26:~/Documents/task2$ mkir word ready backup
+Command 'mkir' not found, did you mean:
+  command 'mkid' from deb id-utils (4.6.28-20250503ss15dabuild1)
+  command 'mkdir' from deb coreutils-from-gnu (0.0.0~ubuntu25)
+  command 'mkdir' from deb coreutils-from-uutils (0.0.0~ubuntu25)
+  command 'mkdir' from deb coreutils-from-busybox (0.0.0~ubuntu25)
+  command 'mkdir' from deb coreutils-from-toybox (0.0.0~ubuntu25)
+  command 'mdir' from deb mtools (4.0.49-1)
+Try: sudo apt install <deb name>
+vboxuser@ububtu26:~/Documents/task2$ mkdir word ready backup
+vboxuser@ububtu26:~/Documents/task2$ ls
+backup  ready  word
+vboxuser@ububtu26:~/Documents/task2$ cd word
+vboxuser@ububtu26:~/Documents/task2/word$ touch plan.txt draft.txt
+vboxuser@ububtu26:~/Documents/task2/word$ nano plan.txt
+vboxuser@ububtu26:~/Documents/task2/word$ nano plan.txt
+vboxuser@ububtu26:~/Documents/task2/word$ sort plam.txt
+sort: cannot read: plam.txt: No such file or directory
+vboxuser@ububtu26:~/Documents/task2/word$ sort plan.txt
+
+Biology
+English
+Informatics
+Math
+vboxuser@ububtu26:~/Documents/task2/word$ cp plan.txt ../backup/plan.txt
+vboxuser@ububtu26:~/Documents/task2/word$ mv plan.txt week1.txt
+vboxuser@ububtu26:~/Documents/task2/word$ nano week1.txt
+vboxuser@ububtu26:~/Documents/task2/word$ nano week1.txt
+vboxuser@ububtu26:~/Documents/task2/word$ mv week1.txt ../ready/
+vboxuser@ububtu26:~/Documents/task2/word$ rm draft.txt
+vboxuser@ububtu26:~/Documents/task2/word$ ls
+vboxuser@ububtu26:~/Documents/task2/word$ cd ..
+vboxuser@ububtu26:~/Documents/task2$ rmdir word
+vboxuser@ububtu26:~/Documents/task2$ ls
+backup  ready
+vboxuser@ububtu26:~/Documents/task2$ ls ready
+week1.txt
+vboxuser@ububtu26:~/Documents/task2$ ls backup
+plan.txt
+vboxuser@ububtu26:~/Documents/task2$ sort ready/week1.txt
+Biology
+English
+History
+Informatics
+Math
+vboxuser@ububtu26:~/Documents/task2$ sort backup/plan.txt
+
+Biology
+English
+Informatics
+Math
+vboxuser@ububtu26:~/Documents/task2$ cd ..
+vboxuser@ububtu26:~/Documents$ touch zad2.txt
+vboxuser@ububtu26:~/Documents$ 
+
+
